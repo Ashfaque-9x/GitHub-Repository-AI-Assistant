@@ -1,0 +1,11 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-dotenv>=1.0
+pydantic>=2.7
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-groq>=0.2
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+rank-bm25>=0.2
+networkx>=3.2
