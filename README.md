@@ -14,6 +14,13 @@ RepoLens clones a **public GitHub repository URL**, indexes Python source code, 
 
 > Current ingestion indexes Python (`.py`) files, matching the original uploaded application. GitHub repositories must be public. Do not expose this local-development API publicly without adding authentication and rate limiting.
 
+## System Architecture
+
+The following diagram illustrates the complete architecture of this RAG.
+
+![GitHubLens-Architecture-Diagram](assets/GitHubLens-Architecture-Diagram.png)
+
+
 ## Project layout
 
 ```text
