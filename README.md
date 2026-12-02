@@ -1,4 +1,4 @@
-# RepoLens — GitHub Codebase Intelligence (FAISS + React + Groq)
+# GitHubLens — GitHub Codebase Intelligence (FAISS + React + Groq)
 
 RepoLens clones a **public GitHub repository URL**, indexes Python source code, and lets you ask conversational questions about its architecture and implementation. It preserves chat history per repository in JSON and stores an independent FAISS index per repository.
 
@@ -53,6 +53,7 @@ From the project root:
 
 ```powershell
 py -3.11 -m venv .venv
+Set-ExecutionPolicy Bypass -Scope Process
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
@@ -78,6 +79,7 @@ Open a second PowerShell terminal from the project root:
 
 ```powershell
 cd frontend
+Set-ExecutionPolicy Bypass -Scope Process
 npm install
 npm run dev
 ```
